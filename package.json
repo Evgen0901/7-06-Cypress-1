@@ -1,0 +1,20 @@
+{
+  "name": "7.6.-cypress-1",
+  "version": "1.0.0",
+  "description": "Любые вопросы по решению задач задавайте в чате учебной группы.",
+  "license": "ISC",
+  "author": "Konovalov",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "web:headed": "cypress run -b chrome --headed -C cypress.config.js",
+    "web:headless": "cypress run -b chrome --headless -C cypress.config.js",
+    "phone:headed": "cypress run -b chrome --headed -C mobile.config.js",
+    "phone:headless": "cypress run -b chrome --headless -C mobile.config.js"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^9.8.0",
+    "cypress": "^15.10.0"
+  }
+}
